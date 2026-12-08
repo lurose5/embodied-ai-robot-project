@@ -1,0 +1,14 @@
+Depth robot agent ready (planner: gemma4, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> Where are you?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `get_pose` with `{}`
+
+
+Fused pose: x = 0.170 m, y = 0.159 m, heading = 27.5 deg (start = 0, 0, 0). Gazebo true pose: x = 0.179 m, y = 0.146 m, heading = 40.6 deg.I am currently at a fused pose of x = 0.170 m, y = 0.159 m, with a heading of 27.5 degrees.
+
+> Finished chain.
+ROSA> I am currently at a fused pose of x = 0.170 m, y = 0.159 m, with a heading of 27.5 degrees.
+You> quit

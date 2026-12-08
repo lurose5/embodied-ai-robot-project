@@ -1,0 +1,3 @@
+test,odom_forward_m,odom_left_m,odom_turn_deg,tape_forward_m,tape_left_m,tape_gap_m,notes
+straight,0.983,-0.136,6.9,1.00,-0.14,,"PID Kp3 Ki15 FF ramp; video IMG_4800"
+square_ccw,0.081,0.425,-8.2,,,0.59,"odom gap 0.433; video IMG_4802"

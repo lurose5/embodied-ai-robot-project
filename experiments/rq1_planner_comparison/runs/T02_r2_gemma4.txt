@@ -1,0 +1,14 @@
+Depth robot agent ready (planner: gemma4, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> What is the distance straight ahead?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `measure_distance` with `{'target': ''}`
+
+
+ahead_m: 1.33 | left_m: 1.33 | right_m: 1.34The distance straight ahead is 1.33 meters.
+
+> Finished chain.
+ROSA> The distance straight ahead is 1.33 meters.
+You> quit

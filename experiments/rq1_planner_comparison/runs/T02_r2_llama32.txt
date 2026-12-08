@@ -1,0 +1,14 @@
+Depth robot agent ready (planner: llama3.2, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> What is the distance straight ahead?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `measure_distance` with `{'target': 'straight ahead'}`
+
+
+Depth error: Unknown color in 'straight ahead'. Name the object with one of these colors: red, yellow, green, blue (for example 'red ball'). Do not move.I will try again with a different object. Please name an object with one of these colors: red, yellow, green, blue. I will measure the distance.
+
+> Finished chain.
+ROSA> I will try again with a different object. Please name an object with one of these colors: red, yellow, green, blue. I will measure the distance.
+You> quit

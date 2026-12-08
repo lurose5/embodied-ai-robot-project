@@ -1,0 +1,108 @@
+{
+  "align": {
+    "matrix": [
+      [
+        0.99383258,
+        -0.02562901,
+        0.10788867,
+        0.34786137
+      ],
+      [
+        0.02562901,
+        -0.89349745,
+        -0.44833633,
+        3.49651285
+      ],
+      [
+        0.10788867,
+        0.44833633,
+        -0.88733003,
+        -0.29739258
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "note": "COLMAP/Brush splat -> upright, floor at y = 0 (splat units)",
+    "points": 52366,
+    "cameras": 263,
+    "floor_inliers": 26852,
+    "angle_between_floor_normal_and_camera_up_deg": 19.19,
+    "points_below_floor_pct": 1.17,
+    "median_camera_height_units": 3.7122
+  },
+  "splat_url": "/scene/room/room-lod.rad",
+  "calibration": {
+    "scale": 0.39070950808968624,
+    "rotation_y": -2.344274145055785,
+    "origin": [
+      1.1225317900669183,
+      0,
+      -0.20841627777641208
+    ],
+    "points": {
+      "start": [
+        1.1225317900669183,
+        0,
+        -0.20841627777641208
+      ],
+      "ahead": [
+        0.22889723771947765,
+        0,
+        -1.123613753527723
+      ],
+      "wall": [
+        -2.4475193061251037,
+        0,
+        2.2834206091667033
+      ],
+      "stairs": [
+        -7.5160595880244525,
+        0,
+        -2.8624910866841495
+      ],
+      "sofa_a": [
+        -1.0053092388812077,
+        0,
+        -5.292366525948978
+      ],
+      "sofa_b": [
+        3.1137794630842826,
+        0,
+        -0.9162055568556817
+      ]
+    },
+    "rows": [
+      {
+        "name": "start paper to left wall corner (5' 8\")",
+        "measured": 1.7272,
+        "model": 1.7010235590540028,
+        "check": false
+      },
+      {
+        "name": "start paper to stair corner (11' 5\")",
+        "measured": 3.4798,
+        "model": 3.5308851687746086,
+        "check": false
+      },
+      {
+        "name": "wall corner to stairs (9' 5\")",
+        "measured": 2.8702000000000005,
+        "model": 2.8220617471187577,
+        "check": false
+      },
+      {
+        "name": "sofa length (7' 7\")",
+        "measured": 2.3114,
+        "model": 2.3480853685672587,
+        "check": true
+      }
+    ],
+    "rms_m": 0.04325194377053286,
+    "method": "floor clicks + iPhone Measure lengths (least-squares scale)"
+  },
+  "saved": "2026-12-08 06:52:58"
+}

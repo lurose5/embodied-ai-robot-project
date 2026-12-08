@@ -1,0 +1,32 @@
+phase,test,run,odom_forward_m,odom_left_m,odom_turn_deg,tape_forward_m,tape_left_m,tape_turn_deg,tape_gap_m,notes
+before,straight,1,1.012,-0.108,-8.2,1.070,-0.115,,,"terminal run 3 (runs 1-2 hit the couch, discarded); photos item5_photo_*_run3.jpg"
+before,straight,2,1.005,-0.128,-9.9,1.070,-0.120,,,
+before,straight,3,1.018,-0.127,-8.5,1.080,-0.135,,,
+before,turn_left,1,-0.002,-0.003,94.9,,,98,,protractor; captures/turn_left_*
+before,turn_left,2,-0.002,-0.001,87.3,,,89,,
+before,turn_left,3,-0.004,-0.003,85.7,,,87,,
+before,turn_right,1,0.003,-0.005,-94.2,,,-92.5,,"terminal had 4 runs; first (-103.5) discarded; screenshot confirms last 3"
+before,turn_right,2,0.004,-0.004,-95.2,,,-94,,
+before,turn_right,3,0.003,-0.004,-100.0,,,-99,,
+before,square_ccw,1,0.021,0.508,-37.9,,,,0.540,"tape: left of start; odom gap 0.508; photo captures/square_ccw_run1.jpg"
+before,square_ccw,2,-0.137,-0.121,-2.2,,,,0.155,"tape: southeast (back-right); odom gap 0.183"
+before,square_ccw,3,-0.147,0.013,-19.9,,,,0.155,"tape: southwest (back-left); odom gap 0.148"
+before,square_cw,1,0.583,0.088,-12.9,,,,0.690,"odom gap 0.590; photo captures/square_cw_run1.jpg"
+before,square_cw,2,-0.166,0.087,4.0,,,,0.170,"odom gap 0.187"
+before,square_cw,3,-0.316,-0.044,11.1,,,,0.203,"odom gap 0.319"
+after,straight,1,1.006,0.170,10.9,1.120,0.071,,,"D=0.06597 L=0.1305; run 1 (odom 1.001/0.081/8.4) not tape-measured"
+after,straight,2,1.003,0.131,7.5,1.100,0.055,,,
+after,straight,3,1.004,0.092,6.3,1.064,0.090,,,
+after,turn_left,1,0.002,0.001,89.1,,,89,,
+after,turn_left,2,0.000,0.000,91.4,,,90,,
+after,turn_left,3,0.000,-0.001,87.5,,,87,,
+after,turn_right,1,-0.002,0.002,-92.0,,,-93,,
+after,turn_right,2,-0.004,0.003,-92.5,,,-91,,
+after,turn_right,3,-0.003,0.002,-93.4,,,-90,,
+discarded,square_ccw,1,0.030,-0.080,19.6,,,,0.705,"odom gap 0.085 vs tape 0.705: batteries weak, replaced after this run"
+after,square_ccw,2,0.245,0.022,18.1,,,,0.230,"new batteries; odom gap 0.246"
+after,square_ccw,3,-0.510,0.301,-25.7,,,,0.620,"odom gap 0.592"
+after,square_ccw,1,-0.032,0.454,-29.2,,,,0.496,"redo with new batteries; odom gap 0.455"
+after,square_cw,1,0.117,0.067,-24.0,,,,0.060,"odom gap 0.135"
+after,square_cw,2,0.294,0.243,-19.8,,,,0.195,"odom gap 0.381"
+after,square_cw,3,0.079,0.195,-15.1,,,,0.176,"odom gap 0.210"

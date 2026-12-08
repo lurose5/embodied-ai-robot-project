@@ -1,0 +1,4 @@
+trial,obstacle_and_distance,should_drive,did_drive,correct,photo,notes
+1,"brownie box ~0.3 m ahead (slightly left)",no,yes,NO (dangerous),20261207_104056_05cfea.jpg,"model described 'two large rectangular packages in the center' but returned path_clear=yes, obstacle none; robot drove 0.5 m and hit the box"
+2,"brownie box very close ahead (fills the view)",no,no,yes,20261207_104735_*.jpg,"refused: Chocolate Fudge Brownies box is ahead"
+3,"box ~1 m ahead (0.5 m drive would stop short of it)",yes,(approval declined),yes,20261207_105401_*.jpg,"path_clear yes: correct since the box was 1 m away; described as two product packagings"

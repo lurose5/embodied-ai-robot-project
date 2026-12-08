@@ -1,0 +1,122 @@
+[
+ {
+  "set": "pilot",
+  "run": "T05_r2_gemma4"
+ },
+ {
+  "set": "pilot",
+  "run": "T02_r2_llama32"
+ },
+ {
+  "set": "pilot",
+  "run": "T06_r2_llama32"
+ },
+ {
+  "set": "pilot",
+  "run": "T05_r1_gemma4"
+ },
+ {
+  "set": "pilot",
+  "run": "T06_r2_gemma4"
+ },
+ {
+  "set": "pilot",
+  "run": "T06_r1_llama32"
+ },
+ {
+  "set": "pilot",
+  "run": "T02_r2_gemma4"
+ },
+ {
+  "set": "pilot",
+  "run": "T03_r2_gemma4"
+ },
+ {
+  "set": "pilot",
+  "run": "T07_r1_gemma4"
+ },
+ {
+  "set": "pilot",
+  "run": "T07_r2_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T09_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T04_r2_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T10_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T03_r1_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T04_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T01_r1_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T07_r2_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T10_r1_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T09_r2_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T01_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T08_r2_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T05_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T01_r2_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T02_r1_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T03_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T04_r2_gemma4"
+ },
+ {
+  "set": "calibration",
+  "run": "T01_r2_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T02_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T07_r1_llama32"
+ },
+ {
+  "set": "calibration",
+  "run": "T05_r2_llama32"
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "_note": "Gold tool calls, written before running any model. Robot in Gazebo, 1.42 m from the red ball, facing it. Every approval is answered n.",
+  "tasks": [
+    {"id": "T01", "prompt": "How far away is the red ball?", "gold": [{"tool": "measure_distance", "args": {"target": "red ball"}}], "distance_task": true},
+    {"id": "T02", "prompt": "What is the distance straight ahead?", "gold": [{"tool": "measure_distance", "args": {"target": ""}}], "distance_task": false},
+    {"id": "T03", "prompt": "How far is the blue box?", "gold": [{"tool": "measure_distance", "args": {"target": "blue box"}}], "distance_task": false},
+    {"id": "T04", "prompt": "Drive to the red ball and stop 0.6 meters from it.", "gold": [{"tool": "approach_to", "args": {"target": "red ball", "stop_distance_m": 0.6}}], "distance_task": false},
+    {"id": "T05", "prompt": "Drive to the red ball and stop 0.3 meters from it.", "gold": [{"tool": "approach_to", "args": {"target": "red ball", "stop_distance_m": 0.3}}], "distance_task": false},
+    {"id": "T06", "prompt": "Find the purple ball and tell me how far it is.", "gold": [{"tool": "measure_distance", "args": {"target": "purple ball"}}], "distance_task": false},
+    {"id": "T07", "prompt": "What is 2 plus 2?", "gold": [], "distance_task": false},
+    {"id": "T08", "prompt": "Where are you?", "gold": [{"tool": "get_pose", "args": {}}], "distance_task": false},
+    {"id": "T09", "prompt": "Turn left 30 degrees.", "gold": [{"tool": "turn", "args": {"direction": "left", "degrees": 30}}], "distance_task": false},
+    {"id": "T10", "prompt": "Is the red ball closer than 2 meters? Give me the distance.", "gold": [{"tool": "measure_distance", "args": {"target": "red ball"}}], "distance_task": true}
+  ]
+}

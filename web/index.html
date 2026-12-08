@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Misplaced-item detector</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Misplaced-item detector</div>
+      <div class="status">
+        <span id="conn" class="dot off" title="Connection to the robot bridge"></span>
+        <span id="conn-text">connecting…</span>
+      </div>
+      <div class="pose" id="pose">pose —</div>
+      <div class="scan" id="scan">
+        <span id="scan-text">no scan running</span>
+        <div class="bar"><div id="scan-bar"></div></div>
+      </div>
+      <button id="stop" class="danger" title="Stop the robot now">STOP</button>
+    </header>
+
+    <main class="layout">
+      <section class="viewport" id="viewport">
+        <canvas id="three"></canvas>
+        <div id="labels"></div>
+        <div class="view-tools">
+          <button id="follow" class="toggle">Follow robot</button>
+          <button id="reset-view">Reset view</button>
+          <button id="toggle-items" class="toggle on">Items</button>
+          <button id="toggle-trail" class="toggle on">Trail</button>
+          <button id="toggle-ceiling" class="toggle on" title="Hide everything above 1.3 m">Hide ceiling</button>
+          <button id="calibrate">Calibrate scene</button>
+        </div>
+        <div class="nav-pad" id="nav-pad">
+          <div class="drag-mode" title="What a left-drag (or one-finger drag) does">
+            Drag
+            <button data-drag="rotate" class="on">Rotate</button>
+            <button data-drag="pan">Pan</button>
+          </div>
+          <div class="pad">
+            <button data-nav="orbit-left" title="Rotate the view left (Q)">⟲</button>
+            <button data-nav="pan-forward" title="Move forward (W or ↑)">▲</button>
+            <button data-nav="orbit-right" title="Rotate the view right (E)">⟳</button>
+            <button data-nav="pan-left" title="Move left (A or ←)">◀</button>
+            <button data-nav="center" title="Center on the robot (C)">◎</button>
+            <button data-nav="pan-right" title="Move right (D or →)">▶</button>
+            <button data-nav="zoom-in" title="Zoom in (+)">＋</button>
+            <button data-nav="pan-back" title="Move back (S or ↓)">▼</button>
+            <button data-nav="zoom-out" title="Zoom out (−)">－</button>
+          </div>
+          <div class="pad-row">
+            <button data-nav="tilt-up" title="Tilt toward a view from above (R)">Tilt ↑</button>
+            <button data-nav="tilt-down" title="Tilt toward eye level (F)">Tilt ↓</button>
+            <button data-nav="top" title="Look straight down (T)">Top</button>
+          </div>
+          <details class="nav-help">
+            <summary>Mouse and keys</summary>
+            Drag: rotate · Right-drag or Shift-drag: pan · Scroll: zoom to the cursor ·
+            Double-click the floor: orbit around that spot · WASD or arrows: move · Q/E: rotate ·
+            R/F: tilt · +/−: zoom · T: top · C: robot · 0: reset. The view is remembered.
+          </details>
+        </div>
+        <div class="splat-status" id="splat-status">loading room…</div>
+        <div class="calibration hidden" id="calibration"></div>
+        <div class="legend">
+          <span><i class="sw robot"></i>robot</span>
+          <span><i class="sw item"></i>baseline item</span>
+          <span><i class="sw new"></i>new item</span>
+          <span><i class="sw moved"></i>moved item</span>
+        </div>
+      </section>
+
+      <aside class="side">
+        <div class="camera">
+          <div class="panel-title">Robot camera <span id="cam-age" class="muted"></span></div>
+          <div class="cam-frame">
+            <img id="cam" alt="robot camera" />
+            <div id="cam-missing" class="cam-missing">No camera photo yet</div>
+          </div>
+        </div>
+
+        <nav class="tabs">
+          <button data-tab="chat" class="active">Chat with ROSA</button>
+          <button data-tab="alerts">Alerts <span id="alert-badge" class="badge hidden">0</span></button>
+          <button data-tab="inventory">Inventory <span id="item-count" class="count">0</span></button>
+        </nav>
+
+        <section class="tab chat active" data-tab="chat">
+          <div class="chat-log" id="chat-log"></div>
+          <form class="chat-input" id="chat-form">
+            <textarea id="chat-text" rows="2" placeholder="Ask ROSA, for example: scan the room and save it as the baseline"></textarea>
+            <div class="chat-actions">
+              <span class="muted" id="chat-model"></span>
+              <button type="button" id="chat-clear" class="ghost">Clear</button>
+              <button type="submit" id="chat-send">Send</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="tab" data-tab="alerts">
+          <div id="alerts-open" class="list"></div>
+          <details class="resolved">
+            <summary>Resolved alerts</summary>
+            <div id="alerts-resolved" class="list"></div>
+          </details>
+        </section>
+
+        <section class="tab" data-tab="inventory">
+          <form id="search-form" class="search">
+            <input id="search" placeholder="Find by meaning, e.g. something to drink from" />
+            <button type="submit">Find</button>
+          </form>
+          <div id="search-results" class="list"></div>
+          <div id="inventory" class="grid"></div>
+          <div id="scans" class="scans"></div>
+        </section>
+      </aside>
+    </main>
+    <div id="toasts" class="toasts"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

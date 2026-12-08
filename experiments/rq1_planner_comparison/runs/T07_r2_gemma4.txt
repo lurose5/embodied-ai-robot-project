@@ -1,0 +1,14 @@
+Depth robot agent ready (planner: gemma4, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> What is 2 plus 2?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `add` with `{'xy_pairs': [[2, 2]]}`
+
+
+[{'2+2': 4}]2 plus 2 is 4.
+
+> Finished chain.
+ROSA> 2 plus 2 is 4.
+You> quit

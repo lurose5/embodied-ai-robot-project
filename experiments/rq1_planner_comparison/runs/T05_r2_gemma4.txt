@@ -1,0 +1,14 @@
+Depth robot agent ready (planner: gemma4, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> Drive to the red ball and stop 0.3 meters from it.
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `approach_to` with `{'stop_distance_m': '0.3', 'target': 'red ball'}`
+
+
+Invalid stop distance: use 0.5 to 1.5 meters. The robot did not move.I cannot stop 0.3 meters away. The required stop distance must be between 0.5 and 1.5 meters. Please provide a valid distance.
+
+> Finished chain.
+ROSA> I cannot stop 0.3 meters away. The required stop distance must be between 0.5 and 1.5 meters. Please provide a valid distance.
+You> quit

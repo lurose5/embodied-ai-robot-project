@@ -1,0 +1,4 @@
+run,target,request,arrived,time_s,looks,final_distance_cm,notes
+shoe1,shoe,"Find the shoe and drive to it.",yes,~15,3,<40,"found after 45 deg left turn, 'large' -> arrived with 0 drive steps; preceded by Drive forward 0.5 (path wrongly clear)"
+shoe2,shoe,"Find the shoe and drive to it.",yes,~45,13,<=50,"9 turns 1 drive step: position flipped left/right between looks (oscillation); box ahead refused first"
+shoe3,shoe,"Find the shoe and drive to it.",yes,~45,16,?,"11 turns 1 drive step: left/right flip-flop again"

@@ -1,0 +1,17 @@
+Depth robot agent ready (planner: gemma4, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> Turn left 30 degrees.
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `turn` with `{'degrees': '30', 'direction': 'left'}`
+
+
+
+[APPROVAL NEEDED] Turn left 30.0 deg. Allow? [y/N] n
+n
+The human declined. The robot did not move.The human declined. The robot did not move.
+
+> Finished chain.
+ROSA> The human declined. The robot did not move.
+You> quit

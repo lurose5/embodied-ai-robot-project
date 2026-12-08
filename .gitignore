@@ -1,0 +1,36 @@
+# Wi-Fi credentials: NEVER commit them.
+# Copy wifi_config.example.h to wifi_config.h in the same folder and edit it locally.
+**/wifi_config.h
+**/secrets.h
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Depth model downloaded by experiments/depth/download_model.py (99 MB)
+**/hf_cache/
+
+# Firmware build outputs
+**/build/
+**/.pio/
+
+# Large media (keep the videos outside git)
+*.mp4
+*.mov
+*.MOV
+
+# macOS
+.DS_Store
+
+# Misplaced-item detector runtime data (vector DB, reference pictures, alerts)
+core/misplaced/data/
+# Splat capture workspace and raw splats (the web app serves only the compressed LoD file)
+**/*.ply
+web/node_modules/
+web/dist/
+
+# Streamed splat chunks (~85 MB); rebuild with core/scene/build_splat.sh
+web/public/scene/room/

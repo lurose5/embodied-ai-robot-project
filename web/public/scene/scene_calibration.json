@@ -1,0 +1,50 @@
+{
+  "align": {
+    "matrix": [
+      [
+        0.99383258,
+        -0.02562901,
+        0.10788867,
+        0.34786137
+      ],
+      [
+        0.02562901,
+        -0.89349745,
+        -0.44833633,
+        3.49651285
+      ],
+      [
+        0.10788867,
+        0.44833633,
+        -0.88733003,
+        -0.29739258
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "note": "COLMAP/Brush splat -> upright, floor at y = 0 (splat units)",
+    "points": 52366,
+    "cameras": 263,
+    "floor_inliers": 26852,
+    "angle_between_floor_normal_and_camera_up_deg": 19.19,
+    "points_below_floor_pct": 1.17,
+    "median_camera_height_units": 3.7122
+  },
+  "splat_url": "/scene/room/room-lod.rad",
+  "calibration": {
+    "approximate": true,
+    "method": "automatic guess: start = centre of the white paper (densest white floor points), heading = the paper's long axis (sign unknown), scale = 1.25 m phone height / median camera height. Replace with 'Calibrate scene' (floor clicks + Measure lengths).",
+    "scale": 0.33673,
+    "rotation_y": -2.39295,
+    "origin": [
+      -0.402,
+      0.0,
+      1.793
+    ],
+    "rms_m": null
+  }
+}

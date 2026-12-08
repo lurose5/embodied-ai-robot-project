@@ -1,0 +1,14 @@
+Depth robot agent ready (planner: gemma4, tools: measure_distance, approach_to, turn, get_pose, stop_robot). Type 'quit' to exit.
+You> How far is the blue box?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `measure_distance` with `{'target': 'blue box'}`
+
+
+target_found: no | ahead_m: 1.33I could not find the blue box. The distance straight ahead is 1.33 meters.
+
+> Finished chain.
+ROSA> I could not find the blue box. The distance straight ahead is 1.33 meters.
+You> quit
